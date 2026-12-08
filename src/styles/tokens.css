@@ -1,0 +1,26 @@
+:root {
+  color-scheme: dark;
+  --space-950: #020b18;
+  --space-900: #061a30;
+  --space-850: #08233d;
+  --space-800: #0b2944;
+  --cyan: #18d9ff;
+  --blue: #359fff;
+  --violet: #9161ed;
+  --magenta: #c34edb;
+  --gold: #f5c65b;
+  --text: #f0fcff;
+  --text-muted: #9bb4c8;
+  --text-dim: #69859d;
+  --line: rgba(127, 187, 218, .15);
+  --line-strong: rgba(127, 187, 218, .28);
+  --glass: rgba(6, 26, 48, .72);
+  --font-display: "Space Grotesk", "Cairo", sans-serif;
+  --font-body: "DM Sans", "Cairo", sans-serif;
+  --font-ar: "Cairo", sans-serif;
+  --container: 1180px;
+  --header-height: 82px;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --shadow-glow: 0 0 70px rgba(24, 217, 255, .11);
+}
